@@ -91,8 +91,8 @@ The tests need no model downloads; `tests/test_api_integration.py` runs the
 full API -> pipeline -> retrieval -> generation path on the committed corpus.
 
 ##  Contributors
-- [AntnheD](https://github.com/AntnheD) (Antnhe Debebe)
+- [AntnheD](https://github.com/AntnheD) (Antnhe Debebe  ATE/3036/14)
 - [Yabu920](https://github.com/Yabu920) (Yeabsra Abera)
 - [Rekik Alemayehu](https://github.com/rekikalemayehu) (Rekik Alemayehu)
-- [tesamuel130](https://github.com/tesamuel130) (Samuel Tesfaye) 
+- [tesamuel130](https://github.com/tesamuel130) (Samuel Tesfaye ATE/0561/14) 
 - [ruthbiniam](https://github.com/ruthbiniam) (Ruth Biniam)
